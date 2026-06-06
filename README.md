@@ -1,5 +1,7 @@
 # ChronicleHub
 
+![ChronicleHub preview](image.png)
+
 A multi-author blog platform I built to learn Django end-to-end. Think Medium — writers publish articles, readers discover stories. The backend is Django + DRF, the frontend is Next.js.
 
 This is a learning project. Every feature was chosen to exercise a specific Django concept: custom user models, signals, ORM relationships, DRF serializers, JWT auth, Google OAuth with django-allauth, and more.
